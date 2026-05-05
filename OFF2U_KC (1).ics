@@ -1,0 +1,351 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//OFF2U Basketball//Kansas City//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:OFF2U Kansas City
+X-WR-CALDESC:OFF2U schedule for Kansas City tournament May 8-10, 2026 (15U/16U/17U)
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:55a4b34e-7012-4507-a26b-274d590a0cca@off2u.basketball
+DTSTAMP:20260505T215115Z
+DTSTART;TZID=America/Chicago:20260508T191000
+DTEND;TZID=America/Chicago:20260508T201000
+SUMMARY:OFF2U 17U vs PAC Pro16 17U
+LOCATION:Homefield Kansas City\, 9250 State Ave\, Kansas City\, KS 66112
+ \, Court 4
+DESCRIPTION:OFF2U Basketball\nIG: https://www.instagram.com/off2u_/\nX: 
+ https://x.com/OFF2U_\nDirector: Monty Patel | 501-283-0804\n-----------
+ ---------\nOFF2U 17U vs PAC Pro16 17U\nFriday\, May 8\, 7:10 PM\nHomefi
+ eld Kansas City\n9250 State Ave\, Kansas City\, KS 66112\nCourt 4\n\n17
+ U ROSTER:\n#0 Doug Young Jr\n#1 Lleyton Weaver\n#2 Korbin Littlejohn\n#
+ 3 Hester Hensley\n#5 Elijah Nolan\n#10 Holden Kirk\n#11 Dawson Young\n#
+ 12 Grayson Sewell\n#13 Simeon Spencer\n#14 Kellen Cash
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:OFF2U 17U vs PAC Pro16 17U
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:OFF2U 17U vs PAC Pro16 17U
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2812510a-fd61-4d0c-89de-604ad821a5b6@off2u.basketball
+DTSTAMP:20260505T215115Z
+DTSTART;TZID=America/Chicago:20260509T153500
+DTEND;TZID=America/Chicago:20260509T163500
+SUMMARY:OFF2U 17U vs 816 Hoops 17U Shamet
+LOCATION:Homefield Kansas City\, 9250 State Ave\, Kansas City\, KS 66112
+ \, Court 3
+DESCRIPTION:OFF2U Basketball\nIG: https://www.instagram.com/off2u_/\nX: 
+ https://x.com/OFF2U_\nDirector: Monty Patel | 501-283-0804\n-----------
+ ---------\nOFF2U 17U vs 816 Hoops 17U Shamet\nSaturday\, May 9\, 3:35 P
+ M\nHomefield Kansas City\n9250 State Ave\, Kansas City\, KS 66112\nCour
+ t 3\n\n17U ROSTER:\n#0 Doug Young Jr\n#1 Lleyton Weaver\n#2 Korbin Litt
+ lejohn\n#3 Hester Hensley\n#5 Elijah Nolan\n#10 Holden Kirk\n#11 Dawson
+  Young\n#12 Grayson Sewell\n#13 Simeon Spencer\n#14 Kellen Cash
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:OFF2U 17U vs 816 Hoops 17U Shamet
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:OFF2U 17U vs 816 Hoops 17U Shamet
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:621dd53f-5d18-4924-8426-a232ff6b31f6@off2u.basketball
+DTSTAMP:20260505T215115Z
+DTSTART;TZID=America/Chicago:20260509T174500
+DTEND;TZID=America/Chicago:20260509T184500
+SUMMARY:OFF2U 17U vs Team Griffin Academy 17U (OK)
+LOCATION:Homefield Kansas City\, 9250 State Ave\, Kansas City\, KS 66112
+ \, Court 5
+DESCRIPTION:OFF2U Basketball\nIG: https://www.instagram.com/off2u_/\nX: 
+ https://x.com/OFF2U_\nDirector: Monty Patel | 501-283-0804\n-----------
+ ---------\nOFF2U 17U vs Team Griffin Academy 17U (OK)\nSaturday\, May 9
+ \, 5:45 PM\nHomefield Kansas City\n9250 State Ave\, Kansas City\, KS 66
+ 112\nCourt 5\n\n17U ROSTER:\n#0 Doug Young Jr\n#1 Lleyton Weaver\n#2 Ko
+ rbin Littlejohn\n#3 Hester Hensley\n#5 Elijah Nolan\n#10 Holden Kirk\n#
+ 11 Dawson Young\n#12 Grayson Sewell\n#13 Simeon Spencer\n#14 Kellen Cas
+ h
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:OFF2U 17U vs Team Griffin Academy 17U (OK)
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:OFF2U 17U vs Team Griffin Academy 17U (OK)
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:37bd0151-ebf1-46ad-a103-b382d8fc1df8@off2u.basketball
+DTSTAMP:20260505T215115Z
+DTSTART;TZID=America/Chicago:20260510T080000
+DTEND;TZID=America/Chicago:20260510T090000
+SUMMARY:OFF2U 17U vs Oklahoma Chaos 17U (OK)
+LOCATION:Homefield Kansas City\, 9250 State Ave\, Kansas City\, KS 66112
+ \, Court 2
+DESCRIPTION:OFF2U Basketball\nIG: https://www.instagram.com/off2u_/\nX: 
+ https://x.com/OFF2U_\nDirector: Monty Patel | 501-283-0804\n-----------
+ ---------\nOFF2U 17U vs Oklahoma Chaos 17U (OK)\nSunday\, May 10\, 8:00
+  AM\nHomefield Kansas City\n9250 State Ave\, Kansas City\, KS 66112\nCo
+ urt 2\n\n17U ROSTER:\n#0 Doug Young Jr\n#1 Lleyton Weaver\n#2 Korbin Li
+ ttlejohn\n#3 Hester Hensley\n#5 Elijah Nolan\n#10 Holden Kirk\n#11 Daws
+ on Young\n#12 Grayson Sewell\n#13 Simeon Spencer\n#14 Kellen Cash
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:OFF2U 17U vs Oklahoma Chaos 17U (OK)
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:OFF2U 17U vs Oklahoma Chaos 17U (OK)
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c47b26d2-7609-4599-a7f4-89d3a0285983@off2u.basketball
+DTSTAMP:20260505T215115Z
+DTSTART;TZID=America/Chicago:20260508T191000
+DTEND;TZID=America/Chicago:20260508T201000
+SUMMARY:OFF2U 16U vs PAC NXT 16U (KS)
+LOCATION:Homefield Kansas City\, 9250 State Ave\, Kansas City\, KS 66112
+ \, Court 6
+DESCRIPTION:OFF2U Basketball\nIG: https://www.instagram.com/off2u_/\nX: 
+ https://x.com/OFF2U_\nDirector: Monty Patel | 501-283-0804\n-----------
+ ---------\nOFF2U 16U vs PAC NXT 16U (KS)\nFriday\, May 8\, 7:10 PM\nHom
+ efield Kansas City\n9250 State Ave\, Kansas City\, KS 66112\nCourt 6\n\
+ n16U ROSTER:\n#1 Daron Hicks\n#2 Tre Hope\n#3 Beckett Scott\n#4 Mason A
+ brahamson\n#5 Jaxsen Wesley\n#10 Hoover Brogdon\n#11 KJ McArthur\n#12 E
+ ddie Young III
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:OFF2U 16U vs PAC NXT 16U (KS)
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:OFF2U 16U vs PAC NXT 16U (KS)
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bc3b428b-cf32-4dc3-b9f9-929a8d033eed@off2u.basketball
+DTSTAMP:20260505T215115Z
+DTSTART;TZID=America/Chicago:20260509T122000
+DTEND;TZID=America/Chicago:20260509T132000
+SUMMARY:OFF2U 16U vs State 38 United 16U
+LOCATION:Homefield Kansas City\, 9250 State Ave\, Kansas City\, KS 66112
+ \, Court 8
+DESCRIPTION:OFF2U Basketball\nIG: https://www.instagram.com/off2u_/\nX: 
+ https://x.com/OFF2U_\nDirector: Monty Patel | 501-283-0804\n-----------
+ ---------\nOFF2U 16U vs State 38 United 16U\nSaturday\, May 9\, 12:20 P
+ M\nHomefield Kansas City\n9250 State Ave\, Kansas City\, KS 66112\nCour
+ t 8\n\n16U ROSTER:\n#1 Daron Hicks\n#2 Tre Hope\n#3 Beckett Scott\n#4 M
+ ason Abrahamson\n#5 Jaxsen Wesley\n#10 Hoover Brogdon\n#11 KJ McArthur\
+ n#12 Eddie Young III
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:OFF2U 16U vs State 38 United 16U
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:OFF2U 16U vs State 38 United 16U
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:393f1550-6123-4b60-a9dc-ad8cb8e412d8@off2u.basketball
+DTSTAMP:20260505T215115Z
+DTSTART;TZID=America/Chicago:20260509T174500
+DTEND;TZID=America/Chicago:20260509T184500
+SUMMARY:OFF2U 16U vs BYC Elite 16U
+LOCATION:Homefield Kansas City\, 9250 State Ave\, Kansas City\, KS 66112
+ \, Court 6
+DESCRIPTION:OFF2U Basketball\nIG: https://www.instagram.com/off2u_/\nX: 
+ https://x.com/OFF2U_\nDirector: Monty Patel | 501-283-0804\n-----------
+ ---------\nOFF2U 16U vs BYC Elite 16U\nSaturday\, May 9\, 5:45 PM\nHome
+ field Kansas City\n9250 State Ave\, Kansas City\, KS 66112\nCourt 6\n\n
+ 16U ROSTER:\n#1 Daron Hicks\n#2 Tre Hope\n#3 Beckett Scott\n#4 Mason Ab
+ rahamson\n#5 Jaxsen Wesley\n#10 Hoover Brogdon\n#11 KJ McArthur\n#12 Ed
+ die Young III
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:OFF2U 16U vs BYC Elite 16U
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:OFF2U 16U vs BYC Elite 16U
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aa97a326-0a25-4e8d-add6-238ce75a2253@off2u.basketball
+DTSTAMP:20260505T215115Z
+DTSTART;TZID=America/Chicago:20260510T090500
+DTEND;TZID=America/Chicago:20260510T100500
+SUMMARY:OFF2U 16U vs Team Griffin Academy 16U (OK)
+LOCATION:Homefield Kansas City\, 9250 State Ave\, Kansas City\, KS 66112
+ \, Court 5
+DESCRIPTION:OFF2U Basketball\nIG: https://www.instagram.com/off2u_/\nX: 
+ https://x.com/OFF2U_\nDirector: Monty Patel | 501-283-0804\n-----------
+ ---------\nOFF2U 16U vs Team Griffin Academy 16U (OK)\nSunday\, May 10\
+ , 9:05 AM\nHomefield Kansas City\n9250 State Ave\, Kansas City\, KS 661
+ 12\nCourt 5\n\n16U ROSTER:\n#1 Daron Hicks\n#2 Tre Hope\n#3 Beckett Sco
+ tt\n#4 Mason Abrahamson\n#5 Jaxsen Wesley\n#10 Hoover Brogdon\n#11 KJ M
+ cArthur\n#12 Eddie Young III
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:OFF2U 16U vs Team Griffin Academy 16U (OK)
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:OFF2U 16U vs Team Griffin Academy 16U (OK)
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ee18ac95-dc82-4ad0-b45b-febdea928d03@off2u.basketball
+DTSTAMP:20260505T215115Z
+DTSTART;TZID=America/Chicago:20260508T212000
+DTEND;TZID=America/Chicago:20260508T222000
+SUMMARY:OFF2U 15U vs PAC Pro16 15U
+LOCATION:AdventHealth Sports Park at Bluhawk\, 16201 Shawnee Drive\, Ove
+ rland Park\, KS 66223\, Court 4
+DESCRIPTION:OFF2U Basketball\nIG: https://www.instagram.com/off2u_/\nX: 
+ https://x.com/OFF2U_\nDirector: Monty Patel | 501-283-0804\n-----------
+ ---------\nOFF2U 15U vs PAC Pro16 15U\nFriday\, May 8\, 9:20 PM\nAdvent
+ Health Sports Park at Bluhawk\n16201 Shawnee Drive\, Overland Park\, KS
+  66223\nCourt 4\n\n15U ROSTER:\n#1 KJ Fuller\n#2 Montae Williams\n#3 Te
+ e Brewer\n#4 Zhion Harris\n#5 DJ Mohn Jr\n#11 Tre' Williams\n#12 Gabe W
+ illiams
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:OFF2U 15U vs PAC Pro16 15U
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:OFF2U 15U vs PAC Pro16 15U
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b37e1c45-907c-4cc1-a28f-302fe5ce9b4d@off2u.basketball
+DTSTAMP:20260505T215115Z
+DTSTART;TZID=America/Chicago:20260509T101000
+DTEND;TZID=America/Chicago:20260509T111000
+SUMMARY:OFF2U 15U vs Lincoln Supreme 15U National 1
+LOCATION:AdventHealth Sports Park at Bluhawk\, 16201 Shawnee Drive\, Ove
+ rland Park\, KS 66223\, Court 5
+DESCRIPTION:OFF2U Basketball\nIG: https://www.instagram.com/off2u_/\nX: 
+ https://x.com/OFF2U_\nDirector: Monty Patel | 501-283-0804\n-----------
+ ---------\nOFF2U 15U vs Lincoln Supreme 15U National 1\nSaturday\, May 
+ 9\, 10:10 AM\nAdventHealth Sports Park at Bluhawk\n16201 Shawnee Drive\
+ , Overland Park\, KS 66223\nCourt 5\n\n15U ROSTER:\n#1 KJ Fuller\n#2 Mo
+ ntae Williams\n#3 Tee Brewer\n#4 Zhion Harris\n#5 DJ Mohn Jr\n#11 Tre' 
+ Williams\n#12 Gabe Williams
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:OFF2U 15U vs Lincoln Supreme 15U National 1
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:OFF2U 15U vs Lincoln Supreme 15U National 1
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e018b8dc-4f79-49d6-8dcc-75a1f3162441@off2u.basketball
+DTSTAMP:20260505T215115Z
+DTSTART;TZID=America/Chicago:20260509T143000
+DTEND;TZID=America/Chicago:20260509T153000
+SUMMARY:OFF2U 15U vs 816 Hoops 15U Shamet
+LOCATION:AdventHealth Sports Park at Bluhawk\, 16201 Shawnee Drive\, Ove
+ rland Park\, KS 66223\, Court 3
+DESCRIPTION:OFF2U Basketball\nIG: https://www.instagram.com/off2u_/\nX: 
+ https://x.com/OFF2U_\nDirector: Monty Patel | 501-283-0804\n-----------
+ ---------\nOFF2U 15U vs 816 Hoops 15U Shamet\nSaturday\, May 9\, 2:30 P
+ M\nAdventHealth Sports Park at Bluhawk\n16201 Shawnee Drive\, Overland 
+ Park\, KS 66223\nCourt 3\n\n15U ROSTER:\n#1 KJ Fuller\n#2 Montae Willia
+ ms\n#3 Tee Brewer\n#4 Zhion Harris\n#5 DJ Mohn Jr\n#11 Tre' Williams\n#
+ 12 Gabe Williams
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:OFF2U 15U vs 816 Hoops 15U Shamet
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:OFF2U 15U vs 816 Hoops 15U Shamet
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a3f8214d-3757-4c67-bb8f-8d518265a24f@off2u.basketball
+DTSTAMP:20260505T215115Z
+DTSTART;TZID=America/Chicago:20260510T090500
+DTEND;TZID=America/Chicago:20260510T100500
+SUMMARY:OFF2U 15U vs Southern Ties 15U PRO16
+LOCATION:AdventHealth Sports Park at Bluhawk\, 16201 Shawnee Drive\, Ove
+ rland Park\, KS 66223\, Court 3
+DESCRIPTION:OFF2U Basketball\nIG: https://www.instagram.com/off2u_/\nX: 
+ https://x.com/OFF2U_\nDirector: Monty Patel | 501-283-0804\n-----------
+ ---------\nOFF2U 15U vs Southern Ties 15U PRO16\nSunday\, May 10\, 9:05
+  AM\nAdventHealth Sports Park at Bluhawk\n16201 Shawnee Drive\, Overlan
+ d Park\, KS 66223\nCourt 3\n\n15U ROSTER:\n#1 KJ Fuller\n#2 Montae Will
+ iams\n#3 Tee Brewer\n#4 Zhion Harris\n#5 DJ Mohn Jr\n#11 Tre' Williams\
+ n#12 Gabe Williams
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:OFF2U 15U vs Southern Ties 15U PRO16
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:OFF2U 15U vs Southern Ties 15U PRO16
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
